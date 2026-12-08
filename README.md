@@ -188,11 +188,3 @@ cl /O2 benchmark.c /Fe:benchmark.exe
 benchmark.exe
 python plot_benchmark.py
 ```
-
-## Pistes d'amélioration
-
-- Tri à bulles avec **arrêt anticipé** (O(n) sur un tableau déjà trié).
-- Tri rapide avec **pivot aléatoire ou médiane de trois** pour éviter le pire cas O(n²) sur les tableaux déjà triés.
-- Tri fusion avec **un seul tampon alloué une fois** au lieu de deux `malloc` par fusion.
-- Benchmark sur d'autres types d'entrées : tableau déjà trié, trié à l'envers, beaucoup de doublons.
-- Ajout d'autres algorithmes : tri par tas (heapsort), tri Shell, tri par comptage.
