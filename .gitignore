@@ -1,0 +1,15 @@
+# Executables et fichiers objets
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+tri
+benchmark
+
+# Configuration locale de l'editeur (chemins specifiques a la machine)
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
